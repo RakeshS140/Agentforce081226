@@ -1,5 +1,6 @@
 public class AccountRevinue {
     //Annual Revenue from the account has to be equally distributed among all the Opps   
+    //Testing GIT Update
     public static void shareEqlToOpp(Map<Id,Account> accMap){
         List<Opportunity> oppList = [SELECT Id, AccountId, Amount FROM Opportunity 
                                      WHERE AccountId IN: accMap.KeySet()];
